@@ -1,20 +1,20 @@
-# Home Assistant Add-ons: @tsujamin's repository
+# Home Assistant Apps: @tsujamin's repository
 
-This repository contains additional add-ons for your Home Assistant.
-These add-ons are primarily used only by the author; as such, your individual mileage may vary.
+The [hass-addons](https://github.com/hass-tailscale/hass-addons) repository contains additional apps (formerly known as add-ons) for your Home Assistant.
+These apps are primarily used only by the author; as such, your individual mileage may vary.
 
-## Installing
+## Installation
 
-A user can add a repository by going to the Supervisor panel in Home Assistant, clicking on the store icon in the top right, copying/pasting the URL of your repository into the repository text area, and clicking on Save.
+1. In Home Assistant, go to **Settings** > **Apps** > **Install app**.
+2. Open the three-dot menu in the top right corner and select **Repositories**.
+3. Select **Add**, enter `https://github.com/hass-tailscale/hass-addons`, and select **Add** again.
 
-See ["Create an add-on repository"](https://developers.home-assistant.io/docs/add-ons/repository/) for more information.
+See the [Tailscale app documentation](https://github.com/hass-tailscale/hass-addons/blob/main/tailscale/DOCS.md) for how to install and set it up.
 
-## Add-ons provided by this repository
+## Repository Apps
 
-- **[Tailscale](https://github.com/hass-tailscale/hass-addons/blob/main/tailscale/README.md)**
+- **[Tailscale](https://github.com/hass-tailscale/hass-addons/blob/main/tailscale/README.md)**: A Tailscale app for Home Assistant, allowing you to connect your Home Assistant instance to your Tailscale network.
 
-    Tailscale's zero-config VPN.
+## Updates
 
-## Updates and version bumps
-
-This repo will periodically be checked and updated as new Tailscale versions are released. If you have an issue with the add-on, please open an issue in this repository.
+New stable Tailscale releases are checked for automatically, and Home Assistant offers the update when one is available. If you have a problem with the app, please [open an issue](https://github.com/hass-tailscale/hass-addons/issues).
